@@ -1,0 +1,32 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111214" />
+      <stop offset="0.55" stop-color="#1A1A1A" />
+      <stop offset="1" stop-color="#111214" />
+    </linearGradient>
+    <radialGradient id="r1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 250) rotate(40) scale(420 340)">
+      <stop stop-color="#B12D2D" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#B12D2D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="r2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(930 560) rotate(-30) scale(520 380)">
+      <stop stop-color="#F7F6F3" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#F7F6F3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <circle cx="260" cy="250" r="520" fill="url(#r1)"/>
+  <circle cx="930" cy="560" r="620" fill="url(#r2)"/>
+  <g opacity="0.35">
+    <path d="M80 610 C 260 470, 450 740, 620 590 S 980 520, 1120 650" stroke="#B12D2D" stroke-width="3" fill="none"/>
+    <path d="M110 520 C 300 400, 430 610, 640 500 S 960 410, 1080 520" stroke="#F7F6F3" stroke-width="2" fill="none"/>
+  </g>
+  <g opacity="0.22">
+    <circle cx="140" cy="140" r="4" fill="#F7F6F3"/>
+    <circle cx="190" cy="180" r="3" fill="#F7F6F3"/>
+    <circle cx="1040" cy="120" r="4" fill="#B12D2D"/>
+    <circle cx="980" cy="180" r="3" fill="#B12D2D"/>
+    <circle cx="600" cy="90" r="2.5" fill="#F7F6F3"/>
+  </g>
+</svg>
+
